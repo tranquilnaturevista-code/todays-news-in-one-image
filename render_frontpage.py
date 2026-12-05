@@ -224,7 +224,8 @@ def lead_story(d):
          "copper-gold mine in Balochistan, evacuating over 1,000 "
          "workers. All seven attackers were killed; three foreign "
          "workers and five Pakistanis died, and two Australians "
-         "were among the hostages.",
+         "were among the hostages. One soldier was also killed, "
+         "the army said.",
          17, 540, gap=5)
     source_line(d, 48, 420, "Source: AP / ISPR  \u2014  6 December 2026")
 
